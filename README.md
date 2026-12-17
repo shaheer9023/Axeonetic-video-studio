@@ -125,7 +125,7 @@ video-studio-skill/
 
 <div align="center">
 
-Built by **Shaheer Ahmad** ([Axeonetic](https://axeonetic.com))  
+Built by **Shaheer Ahmad** ([Axeonetic](https://axeonetic.tech) • [LinkedIn](https://www.linkedin.com/in/shaheer9023))  
 If this saves you hours of video editing & skill-juggling, drop a ⭐ on the repo!
 
 </div>
